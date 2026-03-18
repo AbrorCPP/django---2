@@ -1,4 +1,37 @@
-<a href = "/"> Home Page</a>
-<a href = "/login/"> Login Page</a>
-<a href = "/profile/"> Profile Page</a>
+<div class = "navbar_html">
+    <a href = "/"> Main page </a>
+    <a href = "/contact/"> Contact </a>
+    {% if not user.is_authenticated %}
+    <a href = "/login/" > Login </a>
+    {% else %}
+    <a href = "/service/"> Service </a>
+    <a href = "/logout/" > Logout </a>
+    {% endif %}
+</div>
 
+<style>
+
+    * {
+    margin: 0;
+    padding: 0;
+    }
+
+    .navbar_html {
+    display: flex;
+    flex-direction: row;
+    gap : 10px;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-palette: blue;
+        font-size: large;
+    }
+
+    a{
+        border: darkblue;
+        font-size: 20px;
+    }
+
+    
+</style>

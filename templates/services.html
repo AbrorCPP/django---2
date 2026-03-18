@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Services </title>
+</head>
+<body>
+    {% include 'components/navbar.html' %}
+    <h1>Services</h1>
+    <div class="container">
+        <ul class="list">
+            <li> Delivery </li>
+            <li> Order </li>
+            <li> Shipment </li>
+        </ul>
+
+        <ol class="list">
+            <li> Delivery </li>
+            <li> Order </li>
+            <li> Shipment </li>
+        </ol>
+    </div>
+
+<style>
+    .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-color: red;
+    margin: 20px;
+    }
+
+    .list {
+    background-color: lightblue;
+    }
+</style>
+</body>
+</html>
